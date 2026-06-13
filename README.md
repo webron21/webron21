@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi, I'm Tejas Ruke 👋<br><br>🎓 Computer Science Engineer (Data Science) from the University of Mumbai with a passion for transforming data into actionable insights.<br><br>💡 I enjoy building data-driven solutions using Python, SQL, Machine Learning, and Business Intelligence tools. My focus is on solving real-world business problems through analytics, automation, and predictive modeling.<br><br>## 🚀 What I Do<br>- 📊 Data Analysis & Visualization<br>- 🤖 Machine Learning & Predictive Analytics<br>- 🗄️ SQL Database Management & ETL<br>- 📈 Power BI Dashboard Development<br>- 🔍 Data Cleaning, Processing & Reporting<br>- 🌐 Web Scraping & Data Collection<br><br>## 🛠️ Tech Stack<br>**Languages:** Python, SQL/PLSQL, HTML, CSS<br><br>**Data Science & ML:** Pandas, NumPy, Scikit-learn, Matplotlib<br><br>**Databases:** Oracle SQL, MySQL<br><br>**BI & Analytics:** Power BI, Excel, Google Sheets<br><br>**Tools:** Jupyter Notebook, Google Colab, VS Code, Git, Linux<br><br>## 📌 Featured Projects<br>### ☕ Coffee Shop Sales Analysis<br>- Built an end-to-end analytics pipeline using Oracle SQL and Power BI.<br>- Cleaned, transformed, and analyzed sales data.<br>- Developed interactive dashboards to identify revenue trends, peak sales hours, and top-performing products.<br><br>### 📈 Mutual Fund Forecasting & Analysis Dashboard<br>- Developed an AI-powered Streamlit application for NAV prediction.<br>- Implemented Linear Regression, SMA, and LSTM forecasting models.<br>- Integrated risk analysis, sentiment insights, and real-time financial visualizations.<br><br>## 🎯 Career Objective<br>Seeking opportunities in Data Analytics, Business Analytics, Data Science, and BI Development where I can leverage analytical thinking and technical skills to create impactful business solutions.<br><br>## 📫 Connect With Me<br>- Email: tejasruke2@gmail.com<br>- LinkedIn: Tejas Ruke
 
-<!--
-**webron21/webron21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=webron21&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=webron21&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=webron21&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=webron21&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
